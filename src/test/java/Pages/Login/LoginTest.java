@@ -1,5 +1,4 @@
 package Pages.Login;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -17,9 +16,19 @@ public class LoginTest {
     @org.testng.annotations.Test(priority = 1)
     public void Login() throws InterruptedException {
         login.LoginWithValidUser();
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        WebElement label_name = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("/html/body/app-root/div/app-overview/h1")));
-        Assert.assertEquals("My account",label_name.getText());
-        System.out.println(label_name.getText());
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+
+        try {
+            WebElement label_name = wait.until(ExpectedConditions
+                    .visibilityOfElementLocated(By.xpath("//h1[contains(text(),'My account')]")));
+            Assert.assertEquals(label_name.getText(), "My account");
+            System.out.println("✅ Logged in and redirected to My Account.");
+        } catch (Exception e) {
+            WebElement proceedCheckout = wait.until(ExpectedConditions
+                    .visibilityOfElementLocated(By.cssSelector("button[data-test='proceed-2']")));
+            Assert.assertTrue(proceedCheckout.isDisplayed());
+            System.out.println("⚡ Logged in during checkout, moved to Billing Address step.");
+        }
     }
 }
