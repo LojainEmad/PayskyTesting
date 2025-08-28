@@ -46,7 +46,6 @@ Validate the **end-to-end checkout flow** to ensure functional consistency and r
 ├── src/test/java/Pages         # Page Object Models (POM)  
 ├── src/test/java/Tests         # Test classes with TestNG  
 ├── src/test/resources/TestData # Test data files (Excel/CSV/JSON)  
-├── reports/                    # Test execution reports  
 └── README.md                   # Documentation  
 ```
 
@@ -77,12 +76,6 @@ Validate the **end-to-end checkout flow** to ensure functional consistency and r
 3. **Run the TestNG suite:**  
    ```bash
    mvn test
-   ```
-
-4. **View the report:**  
-   Open:
-   ```
-   /reports/testng-report.html
    ```
 
 ---
