@@ -1,25 +1,25 @@
 # 🛒 Web Automation Task – Checkout Flow Validation  
 
-This project implements an **automated test** to validate the **checkout process workflow** of the [Practice Software Testing Demo Application](https://practicesoftwaretesting.com/).  
-The automation framework is built using **Selenium WebDriver** and **TestNG**, following a **data-driven testing approach** for reliability and reusability.  
+This project implements an **automated test suite** to validate the **checkout process workflow** of the [Practice Software Testing Demo Application](https://practicesoftwaretesting.com/).  
+The framework is built with **Selenium WebDriver** and **TestNG**, using a **data-driven testing approach** for scalability, reliability, and reusability.  
 
 ---
 
-## 📌 Task Objective  
-The goal is to ensure functional consistency and reliability of the **checkout flow**, from product selection to order confirmation, with support for multiple test datasets.
+## 📌 Objective  
+Validate the **end-to-end checkout flow** to ensure functional consistency and reliability, from product selection to order confirmation, across multiple test datasets.  
 
 ---
 
 ## ⚙️ System Under Test (SUT)  
-- Application URL: [https://practicesoftwaretesting.com/](https://practicesoftwaretesting.com/)  
+- **Application URL**: [https://practicesoftwaretesting.com/](https://practicesoftwaretesting.com/)  
 
 ---
 
-## 🚀 Scope / Automated User Flow  
+## 🚀 Automated User Flow  
 1. **Product Selection & Cart Addition**  
    - Navigate to the product catalog.  
    - Select a product *(parameterized for multiple products)*.  
-   - Add the selected product to the shopping cart.  
+   - Add the selected product to the cart.  
 
 2. **Checkout Process**  
    - Proceed to the checkout page.  
@@ -29,26 +29,26 @@ The goal is to ensure functional consistency and reliability of the **checkout f
 
 4. **Order Completion**  
    - Submit the order.  
-   - Verify that the confirmation page/message is displayed with an invoice number.  
+   - Validate confirmation message & invoice number.  
 
 ---
 
 ## ✅ Verification Points  
 - Product successfully added to the cart.  
 - Checkout page loads correctly.  
-- Order confirmation message is displayed.  
+- Order confirmation message & invoice number displayed.  
 
 ---
 
 ## 📂 Project Structure  
-├── src/test/java/Pages # Page Object Models (POM)
-├── src/test/java/Tests # Test classes with TestNG
-├── src/test/resources/TestData # Test data files (e.g., Excel/CSV/JSON)
-├── reports/ # Test execution reports
-└── README.md # Documentation
 
-yaml
-Copy code
+```
+├── src/test/java/Pages         # Page Object Models (POM)  
+├── src/test/java/Tests         # Test classes with TestNG  
+├── src/test/resources/TestData # Test data files (Excel/CSV/JSON)  
+├── reports/                    # Test execution reports  
+└── README.md                   # Documentation  
+```
 
 ---
 
@@ -57,37 +57,45 @@ Copy code
 - **Maven**  
 - **TestNG**  
 - **Selenium WebDriver**  
-- A browser driver (e.g., ChromeDriver)  
+- **Browser driver** (e.g., ChromeDriver)  
 
 ---
 
 ## ▶️ How to Run the Tests  
-1. Clone the repository:  
+
+1. **Clone the repository:**  
    ```bash
    git clone https://github.com/LojainEmad/PayskyTesting
-   cd your-repo
-Install dependencies:
+   cd PayskyTesting
+   ```
 
-bash
-Copy code
-mvn clean install
-Run the TestNG suite:
+2. **Install dependencies:**  
+   ```bash
+   mvn clean install
+   ```
 
-bash
-Copy code
-mvn test
-View the execution report in:
+3. **Run the TestNG suite:**  
+   ```bash
+   mvn test
+   ```
 
-bash
-Copy code
-/reports/testng-report.html
-📊 Deliverables
-Automated test script(s) covering the checkout flow.
+4. **View the report:**  
+   Open:
+   ```
+   /reports/testng-report.html
+   ```
 
-Data-driven implementation for multiple datasets.
+---
 
-Test execution report with pass/fail results.
+## 📊 Deliverables  
+- Automated scripts covering the checkout flow.  
+- Data-driven testing implementation with multiple datasets.  
+- Test execution reports with pass/fail status.  
 
-🎥 Demo
-You can view a recorded demo of the test execution here:
-👉 Google Drive Demo Link
+---
+
+## 🎥 Demo  
+You can view a recorded demo of the test execution here:  
+👉 [Google Drive Demo Link](https://drive.google.com/file/d/1X_Wt8iyyS_RKhvBgA4LgjLojXVFnDkM3/view?usp=drive_link)  
+
+---
